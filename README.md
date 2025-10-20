@@ -1,1 +1,1 @@
-# CS-350--Emerging-Syd-Arch-Tech
+# CS-350--Emerging-Sys-Arch-Tech
